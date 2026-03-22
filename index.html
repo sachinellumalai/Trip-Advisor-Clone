@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripadvisor Clone | Modern Edition</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar__s1">
+            <h1 class="navbar__s1__title">Tripadvisor</h1>
+        </div>
+
+        <div class="navbar__s2">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input placeholder="Search destinations, hotels, activities...">
+        </div>
+
+        <div class="navbar__s3">
+            <p>Discover</p>
+            <p>Trips</p>
+            <p>Review</p>
+            <button class="signin-btn">Sign in</button>
+        </div>
+    </nav>
+
+    <!-- Categories -->
+    <div class="categories fade-in">
+        <div class="category-item">
+            <div class="icon-wrapper"><i class="fa-solid fa-hotel"></i></div>
+            <p>Hotels</p>
+        </div>
+        <div class="category-item">
+            <div class="icon-wrapper"><i class="fa-solid fa-utensils"></i></div>
+            <p>Restaurants</p>
+        </div>
+        <div class="category-item">
+            <div class="icon-wrapper"><i class="fa-solid fa-ticket"></i></div>
+            <p>Things to Do</p>
+        </div>
+        <div class="category-item">
+            <div class="icon-wrapper"><i class="fa-solid fa-house"></i></div>
+            <p>Holiday Homes</p>
+        </div>
+        <div class="category-item">
+            <div class="icon-wrapper"><i class="fa-solid fa-plane"></i></div>
+            <p>Flights</p>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero slide-up">
+        <div class="hero__content">
+            <h1 class="hero__title">Where to?</h1>
+            <div class="search-box">
+                <div class="input-container">
+                    <i class="fa-solid fa-house-chimney"></i>
+                    <input type="text" placeholder="Places to go, things to do...">
+                </div>
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended for You -->
+    <section class="recommended scroll-reveal">
+        <h2 class="section-title">Recommended for you</h2>
+        <div class="recommended__container">
+            <div class="card">
+                <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=400&q=80" alt="Paris">
+                    <span class="badge">Top Choice</span>
+                </div>
+                <div class="card__content">
+                    <h3>Paris: Eiffel Tower Tour</h3>
+                    <p class="card__rating">
+                        <span class="dots">●●●●●</span> 4.5k reviews
+                    </p>
+                    <p class="card__price">from ₹4,500</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=400&q=80" alt="Tokyo">
+                </div>
+                <div class="card__content">
+                    <h3>Tokyo: Shibuya Crossing</h3>
+                    <p class="card__rating">
+                        <span class="dots">●●●●●</span> 12k reviews
+                    </p>
+                    <p class="card__price">from ₹2,200</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=80" alt="Bali">
+                </div>
+                <div class="card__content">
+                    <h3>Bali: Ubud Temple Walk</h3>
+                    <p class="card__rating">
+                        <span class="dots">●●●●○</span> 3.2k reviews
+                    </p>
+                    <p class="card__price">from ₹1,500</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=400&q=80" alt="Greece">
+                </div>
+                <div class="card__content">
+                    <h3>Santorini: Boat Cruise</h3>
+                    <p class="card__rating">
+                        <span class="dots">●●●●●</span> 8.9k reviews
+                    </p>
+                    <p class="card__price">from ₹10,500</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Destinations -->
+    <section class="recommended scroll-reveal">
+        <h2 class="section-title">Top stays for your next trip</h2>
+        <div class="recommended__container">
+            <div class="card">
+                <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=400&q=80" alt="Hotel">
+                </div>
+                <div class="card__content">
+                    <h3>The Ritz-Carlton</h3>
+                    <p class="card__rating"><span class="dots">●●●●●</span> Luxury Stay</p>
+                    <p class="card__price">₹25,000 per night</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=400&q=80" alt="Restaurant">
+                </div>
+                <div class="card__content">
+                    <h3>The Green Kitchen</h3>
+                    <p class="card__rating"><span class="dots">●●●●○</span> Top Rated Food</p>
+                    <p class="card__price">Average ₹2,500</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__section">
+                <h4>About Tripadvisor</h4>
+                <p>About Us</p>
+                <p>Press</p>
+                <p>Resources and Policies</p>
+                <p>Careers</p>
+            </div>
+            <div class="footer__section">
+                <h4>Explore</h4>
+                <p>Write a review</p>
+                <p>Add a Place</p>
+                <p>Join</p>
+                <p>Travelers' Choice</p>
+            </div>
+            <div class="footer__section">
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Contact Us</p>
+                <p>Terms of Use</p>
+                <p>Privacy Policy</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2026 Tripadvisor LLC All rights reserved. Built with ❤️ for Travelers.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
